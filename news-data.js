@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
+    body: "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Persona series.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "GTA 6\u2019s Criminal Profile Isn\u2019t a Morality Spectrum \u2013 It\u2019s an RPG Class System",
+    body: "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Credential Remediation Is Slow When You Don\u2019t Know What Will Break",
+    body: "TL;DR\n\n\n  More than 64% still valid after four years: GitGuardian\u2019s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on w",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+    body: "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal c",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "The Official Elder Scrolls Cookbook Is at Its Lowest Price All Year on Black Friday",
     body: "The Official Elder Scrolls Cookbook Is at Its Lowest Price All Year on Black Friday",
     time: "just now",
