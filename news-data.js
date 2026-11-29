@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+    body: "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "The Nintendo Switch 2 \"Choose Your Game\" Bundle Is Back in Stock for Black Friday",
+    body: "Choose between Pokemon Pokopia, Donkey Kong Banana, and Mario Kart World.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Credential Remediation Is Slow When You Don\u2019t Know What Will Break",
+    body: "TL;DR\n\n\n  More than 64% still valid after four years: GitGuardian\u2019s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on w",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
+    body: "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a s",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
     body: "Worth it for Grand Theft Auto 6.",
     time: "just now",
