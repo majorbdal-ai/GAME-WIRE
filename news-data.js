@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "The Nintendo Switch 2 \"Choose Your Game\" Bundle Is Back in Stock for Black Friday",
+    body: "Choose between Pokemon Pokopia, Donkey Kong Banana, and Mario Kart World.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "GTA 6\u2019s Criminal Profile Isn\u2019t a Morality Spectrum \u2013 It\u2019s an RPG Class System",
+    body: "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Credential Remediation Is Slow When You Don\u2019t Know What Will Break",
+    body: "TL;DR\n\n\n  More than 64% still valid after four years: GitGuardian\u2019s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on w",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
+    body: "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose?\n\nAccording to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000 investigate",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
     body: "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
     time: "just now",
