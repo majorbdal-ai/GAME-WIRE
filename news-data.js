@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Dragon Quest Monsters: The Withered World Review",
+    body: "Dragon Quest Monsters: The Withered World's story leaves much to be desired, but its deep and customizable monster-wrangling system and rewarding fights means it's ultimately a compelling monster tame",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Metroid Prime 4: Beyond Drops to $30 on Switch 2 for Cyber Monday",
+    body: "Metroid Prime 4: Beyond is down to $29.50 on Switch 2 in the Cyber Monday sales. But, we expect this deal to sell out fast.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    body: "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plug",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    body: "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "'I'm Gonna Become a Late-in-Life Gamer!' \u2014 Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
     body: "Cary Rae Jepsen said she is ready to be a \"late-in-life gamer\" after GTA 6 helped her song, 'Run Away With Me,' find a new audience.",
     time: "just now",
