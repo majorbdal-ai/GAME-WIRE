@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Pok\u00e9mon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing",
+    body: "A Pok\u00e9mon fan is going viral after showing off the hand-painted Van Gogh Pikachu card their mother painstakingly created for them.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "How Critical Role Brought Hololive VTubers Into the Room for Shattered Legends",
+    body: "Get an exclusive look at the characters of Shattered Legends as Marisha Ray and Nerissa Ravencroft discuss the Critical Role and hololive Daggerheart crossover.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    body: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) cata",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    body: "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, th",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Dragon Quest Monsters: The Withered World Review",
     body: "Dragon Quest Monsters: The Withered World's story leaves much to be desired, but its deep and customizable monster-wrangling system and rewarding fights means it's ultimately a compelling monster tame",
     time: "just now",
