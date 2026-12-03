@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+    body: "Rockstar Games has confirmed that it considered a third protagonist for GTA 6, and players may have even found some references to the unknown character.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "\u2018It Felt Like a Gut Punch\u2019 \u2014 Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team\u2019s Small Size",
+    body: "Former staff at id Software who were laid off as part of Xbox\u2019s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team\u2019s already small s",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    body: "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 f",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    body: "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker t",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
     body: "New footage of Agent Spider in Invincible VS has revealed a horrific and hilarious parody of Gwen Stacy's death scene from the Spider-Man comics.",
     time: "just now",
