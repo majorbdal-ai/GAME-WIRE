@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings \u2014 Here's How It Actually Works",
+    body: "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings \u2014 here's how it actually works.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "The Home Alone House Is Coming to Disney Dreamlight Valley",
+    body: "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    body: "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an a",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    body: "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
     body: "Score a six-star wanted haul with the best Grand Theft Auto 6 merch released so far.",
     time: "just now",
