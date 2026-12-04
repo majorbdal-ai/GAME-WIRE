@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "GTA 6 PC Release Date: Everything We Know So Far",
+    body: "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "WoW Forever Gets Pirate Raid Teaser \u2014 Check Out a First Look",
+    body: "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    body: "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities sinc",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    body: "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framewor",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings \u2014 Here's How It Actually Works",
     body: "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings \u2014 here's how it actually works.",
     time: "just now",
