@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+    body: "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Another 99 Incredible Details in GTA 6",
+    body: "The moment we finalised our first dive into GTA 6\u2019s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    body: "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    body: "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
     body: "A report from Bloomberg suggests the debut trailer for EA\u2019s Iron Man was originally intended to air at The Game Awards next week but was removed from the event\u2019s programming after a gameplay leak surf",
     time: "just now",
