@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+    body: "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the company has responded.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+    body: "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar\u2019s record-breaking game.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    body: "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    body: "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company R",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "GTA 6 PC Release Date: Everything We Know So Far",
     body: "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive.",
     time: "just now",
