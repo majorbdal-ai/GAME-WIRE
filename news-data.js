@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+    body: "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
+    body: "Epic Games has revealed Fortnite Infinite after the Out of Time event marked the beginning of a new era, and we've gathered everything you need to know right here.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    body: "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the f",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    body: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acroni",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
     body: "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
     time: "just now",
