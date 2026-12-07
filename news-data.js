@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+    body: "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "UPDATED: Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+    body: "Ed Boon has clarified what he meant when he said the next Mortal Kombat is \"not another reboot.\"",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    body: "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover,",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    body: "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
     body: "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
     time: "just now",
