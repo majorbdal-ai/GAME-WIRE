@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Obsession Star Inde Navarrette Reveals She Played GTA 6 to 'Calm Down' Before Golden Globes Nomination",
+    body: "Inde Navarrette revealed that she played GTA 6 to help herself \u201ccalm down\u201d in the lead-up to the Golden Globes nominees getting revealed.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Valorant Short Film Revealed With Teaser Featuring Animation Work From Studio Behind Arcane",
+    body: "Riot Games has revealed it's teamed up with Arcane animation studio Fortiche to develop a Valorant short film, and the first teaser is out now.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    body: "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the l",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    body: "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscriptio",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
     body: "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
     time: "just now",
