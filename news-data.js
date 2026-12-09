@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas",
+    body: "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
+    body: "GTA 6, Resident Evil Requiem, and Mixtape are among 10 Best Game contenders as BAFTA unveils its 2027 Games Awards longlist of 60 titles",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    body: "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has to",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "5 AI Attacks of 2026: What to Test on Your Website Now",
+    body: "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
     body: "It's no secret that millions of players are neck-deep in GTA 6's fictional Florida, as day-one sales alone were a staggering 32.5 million copies, making it the biggest launch in entertainment history.",
     time: "just now",
