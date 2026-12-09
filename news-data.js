@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
+    body: "Story of Seasons and IGN both turn 30. Check out character designer Igusa Matsuyama's anniversary poster, plus enter to win plushies, game keys and more.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Astro Bot Joins PS Plus Catalog Along With Mass Effect: Legendary Edition and More in December",
+    body: "It's a big month for the PlayStation Plus Catalog in December. Here's the official lineup.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    body: "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tr",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    body: "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas",
     body: "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas",
     time: "just now",
