@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
+    body: "We Are Mass Effect takes out another billboard, this time bringing the Save Mass Effect message to The Game Awards.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "LIVE: The Game Awards 2026 Set for Big Reveals, but Who Will Win Game of the Year?",
+    body: "It\u2019s time for The Game Awards 2026, and IGN is reporting live on all the announcements, trailers, and of course the winners and losers on what is the video game industry's biggest night of the year.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    body: "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    body: "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
     body: "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements.",
     time: "just now",
