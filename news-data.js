@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "The Witcher 4\u2019s Game Director on a GTA 5 to GTA 6-Style Generation Leap: \u2018For Sure the Scale, the Fidelity\u2019",
+    body: "The Witcher 4's game director discusses the GTA 5 to GTA 6-like generational leap between Wild Hunt and Ciri's upcoming adventure.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Select PS5 Games Are up to 59% Off for Prime Members at Amazon After The Game Awards, but Only for Today",
+    body: "Following The Game Awards, Amazon has discounted a wide variety of this year's nominees on PlayStation 5 exclusively for Prime members. Savings stretch up to 59% off, but they're only available for to",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    body: "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targetin",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    body: "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whet",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
     body: "We Are Mass Effect takes out another billboard, this time bringing the Save Mass Effect message to The Game Awards.",
     time: "just now",
