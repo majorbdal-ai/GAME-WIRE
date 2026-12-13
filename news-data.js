@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
+    body: "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "The Cosmere RPG: Mistborn Expansion Review",
+    body: "The Cosmere RPG: Mistborn Expansion Review",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    body: "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bi",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    body: "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the c",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Professor Layton and the New World of Steam Review So Far",
     body: "A brain teasing revival with a cautiously optimistic start.",
     time: "just now",
