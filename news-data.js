@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
+    body: "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear \u2014 they aren\u2019t using any of it, even for coding.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+    body: "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its ne",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    body: "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authen",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+    body: "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
     body: "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
     time: "just now",
