@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
+    body: "Some folks at Larian suggest that the latest Divinity teaser included a brief shot of an important character, and fans are already interested.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
+    body: "In what might be the funniest GTA 6 discovery yet, the best way to rob a jewellery store is to cover it in manure.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    body: "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    body: "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts mak",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
     body: "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear \u2014 they aren\u2019t using any of it, even for coding.",
     time: "just now",
