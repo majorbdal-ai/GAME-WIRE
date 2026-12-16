@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "GTA V Is $9.99 Today Only in Best Buy\u2019s 12 Days of Gaming Sale",
+    body: "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
+    body: "The long-awaited creature-collecting game from Pearl Abyss finally has a release window. DokeV is coming in 2028, and to celebrate that announcement, we just got a look at fresh gameplay and some new ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    body: "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware a",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    body: "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's ma",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
     body: "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
     time: "just now",
