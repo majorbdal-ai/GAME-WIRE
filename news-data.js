@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Outlast Movie in the Works From NEON, JT Petty to Write Script",
+    body: "A live-action Outlast movie is in the works from NEON, and its script is being penned by the game's original writer.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+    body: "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major pa",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    body: "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    body: "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
     body: "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards. The short trailer used in-game environment assets, and ended with a shot",
     time: "just now",
