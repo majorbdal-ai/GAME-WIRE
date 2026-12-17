@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+    body: "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+    body: "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games alr",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    body: "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker contain",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    body: "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attac",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "GTA V Is $9.99 Today Only in Best Buy\u2019s 12 Days of Gaming Sale",
     body: "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
     time: "just now",
