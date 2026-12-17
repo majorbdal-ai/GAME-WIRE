@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
+    body: "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards. The short trailer used in-game environment assets, and ended with a shot",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
+    body: "Thanks to its compelling retro-sci-fi aesthetic, array of strange characters, and memorable boss fights, Atomic Heart was one of the freshest, most original, and best-looking single-player first-perso",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    body: "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 20",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    body: "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their arti",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
     body: "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
     time: "just now",
