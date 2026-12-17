@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+    body: "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "World of Warcraft Forever's Hardcore Mode Launches February 4",
+    body: "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will fina",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    body: "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genu",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    body: "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
     body: "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
     time: "just now",
