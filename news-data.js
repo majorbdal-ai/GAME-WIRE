@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+    body: "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "'I Don't Pander to Them' \u2014 RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+    body: "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to \u201cpander\u201d to female fans of the Yakuza games despite them making up nearly 40% of the series\u2019 playerbase.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    body: "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    body: "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-sev",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "'I Don't Pander to Them' \u2014 RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
     body: "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to \u201cpander\u201d to female fans of the Yakuza games despite them making up nearly 40% of the series\u2019 playerbase.",
     time: "just now",
