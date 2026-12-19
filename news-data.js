@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "How to Play the Grand Theft Auto Games in Order",
+    body: "How to navigate every GTA timeline.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Doom Devs Tight-Lipped About Next Project, but Say 'There\u2019s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+    body: "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade. I t",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    body: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    body: "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party For Free on Steam",
     body: "Right after Vampire Survivors developer Poncle just celebrated that game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
     time: "just now",
