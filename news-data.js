@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Doom Devs Tight-Lipped About Next Project, but Say 'There\u2019s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+    body: "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade. I t",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+    body: "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red\u2019s RPG series. Book author Andrzej Sapkowski went on record to say he doesn\u2019t recognize schools as canonical to ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    body: "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result sh",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    body: "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"T",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
     body: "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
     time: "just now",
