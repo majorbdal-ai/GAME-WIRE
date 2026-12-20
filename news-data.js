@@ -47,6 +47,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "HACKING",
     color: "var(--violet)",
+    title: "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    body: "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    body: "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyo",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+    body: "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Resident Evil Veronica Is Capcom\u2019s Chance To Turn a Flawed Favorite Into One of 2027\u2019s Best Games",
+    body: "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
     title: "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
     body: "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to t",
     time: "just now",
