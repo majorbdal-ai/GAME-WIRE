@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Resident Evil Veronica Is Capcom\u2019s Chance To Turn a Flawed Favorite Into One of 2027\u2019s Best Games",
+    body: "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+    body: "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now. Both Judas and BioShock are under t",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Rebuild the planet",
+    body: "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it.\n\nI hope I\u2019m not making that mistake again right now.\n\nEv",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    body: "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
     body: "As expected, Riot\u2019s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of",
     time: "just now",
