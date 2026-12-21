@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "No, the WoW Token Isn't Coming to World of Warcraft Forever \u2013 Not Yet, at Least",
+    body: "When Blizzard first announced WoW Forever at Blizzcon 2026, it quickly reassured players that the WoW token wouldn't be coming to the game. But over the weekend, data miners found references to the mi",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Save $15 Off The Legend of Zelda: Ocarina of Time for Switch 2 With Delivery Before Christmas",
+    body: "Lowest price of the year (beats Black Friday).",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    body: "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer ad",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    body: "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Wuthering Waves 4.0 Let Me Fly a Mechsuit, Explore the Bottom of the Sea, and Roll Lots and Lots of Dice | IGN Preview",
     body: "Wuthering Waves\u2019s newest update comes with the Strider Mechsuit. If you\u2019ve ever played Anthem (RIP), it\u2019s kind of like that. Your character is wearing Iron Man armor, and you can zoom around, skim the",
     time: "just now",
