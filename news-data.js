@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Modders Behind Popular Crusader Kings 3 Overhauls Protest Paradox AI Push",
+    body: "Modders behind the Game of Thrones, Elder Scrolls, and Dragon Age overhauls for Crusader Kings 3 totally reject AI after Paradox's latest controversy.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
+    body: "Now GTA 6 is out, what will the army of people who worked for years to piece together its map ahead of launch do next? We spoke to them to find out.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    body: "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthrop",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    body: "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
     body: "Avengers: Doomsday's plot and Super Smash Bros. Brawl's Subspace Emissary story mode apparently have a few things in common, with fans taking to the internet to point out more than a few striking simi",
     time: "just now",
