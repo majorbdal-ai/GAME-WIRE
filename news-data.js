@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Solo Dev Speaks Out After Streamer xQc Cloned Their Game With AI During Livestream",
+    body: "A 25-year-old solo developer has issued a statement after xQc used AI to clone their game during a livestream.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "On the Heels of GTA 6, Fable Picked the Perfect Moment To Return",
+    body: "GTA 6 has made us rethink what open world games can be. 2027's Fable, with its ambitious approach to simulating an entire world of NPCs with likes and dislikes, will arrive at exactly the right time.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    body: "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    body: "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Modders Behind Popular Crusader Kings 3 Overhauls Protest Paradox AI Push",
     body: "Modders behind the Game of Thrones, Elder Scrolls, and Dragon Age overhauls for Crusader Kings 3 totally reject AI after Paradox's latest controversy.",
     time: "just now",
