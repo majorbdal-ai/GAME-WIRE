@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "This Is How the Warcraft TV Show Can Succeed Where the Movie Failed",
+    body: "Over the weekend, Microsoft and Skydance announced that a Warcraft TV show in is the works, produced\u00a0 by the same folks behind the excellent Fallout series. As a lifelong Warcraft addict, this is incr",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+    body: "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    body: "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Ai",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    body: "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw is in uht",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Solo Dev Speaks Out After Streamer xQc Cloned Their Game With AI During Livestream",
     body: "A 25-year-old solo developer has issued a statement after xQc used AI to clone their game during a livestream.",
     time: "just now",
