@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies \u2014 and Luckily, One of Them Is Already Being Made",
+    body: "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she\u2019d most like to help bring to the big screen \u2014 and she named Outlast and The Wolf Among Us",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
+    body: "The CEO of Saber Interactive has suggested a remake of Star Wars: Knights of the Old Republic 2 is highly likely.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    body: "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally ret",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    body: "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "This Is How the Warcraft TV Show Can Succeed Where the Movie Failed",
     body: "Over the weekend, Microsoft and Skydance announced that a Warcraft TV show in is the works, produced\u00a0 by the same folks behind the excellent Fallout series. As a lifelong Warcraft addict, this is incr",
     time: "just now",
