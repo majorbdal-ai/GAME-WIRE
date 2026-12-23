@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone",
+    body: "Yesterday, IGN spoke to the 25-year-old solo developer who saw their game cloned by F\u00e9lix \"xQc\" Lengyel during a livestream. The streamer has since responded, hitting out at the developer's complaint.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
+    body: "Cliff Bleszinski, best known for working on the Gears of War series during his time with Epic Games, has commented on the use of generative AI in game development, insisting everyone's using it in sec",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    body: "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    body: "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unpr",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies \u2014 and Luckily, One of Them Is Already Being Made",
     body: "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she\u2019d most like to help bring to the big screen \u2014 and she named Outlast and The Wolf Among Us",
     time: "just now",
