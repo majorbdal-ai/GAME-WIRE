@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn\u2019t)",
+    body: "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "No, You Probably Won\u2019t Get to Play as Chris Redfield in Resident Evil Requiem\u2019s Echoes of Spencer DLC",
+    body: "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-a",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    body: "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    body: "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are list",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
     body: "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
     time: "just now",
