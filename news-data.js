@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+    body: "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+    body: "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    body: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    body: "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
     body: "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's ra",
     time: "just now",
