@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+    body: "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Pok\u00e9mon Winds and Waves Could Completely Revitalize the Franchise in 2027",
+    body: "With potentially hundreds of new Pok\u00e9mon and the freedom to evolve battles in exciting new ways, Pok\u00e9mon Winds and Waves could be the start of a very special 10th generation.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    body: "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+    body: "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
     body: "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
     time: "just now",
