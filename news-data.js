@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
+    body: "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+    body: "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    body: "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    body: "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a state",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "'I Took One Picture' \u2014 GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
     body: "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out bef",
     time: "just now",
