@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "First PlayStation Plus Games for 2027 Confirmed",
+    body: "PlayStation has revealed the free games coming to PlayStation Plus in January 2027.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+    body: "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6\u2019s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason\u2019s stilted seafront house, the YouTub",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    body: "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAcco",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    body: "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way i",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
     body: "Resident Evil has been the king of horror gaming, console generation after console generation, by always staying ahead of what gamers would crave from horror.",
     time: "just now",
