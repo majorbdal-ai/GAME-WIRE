@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "Metro Author Hits Back as Russia Designates Developer 4A Games an 'Undesirable' Organization",
+    body: "The developer of the Metro series of first-person shooters, 4A Games, has been flagged as an \u201cundesirable\u201d organization by Russian authorities. The Ukranian-founded, Malta-registered studio has been a",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+    body: "One of the more prolific Rockstar fan accounts has been digging through the game\u2019s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to m",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    body: "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures ",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    body: "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busine",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "First PlayStation Plus Games for 2027 Confirmed",
     body: "PlayStation has revealed the free games coming to PlayStation Plus in January 2027.",
     time: "just now",
