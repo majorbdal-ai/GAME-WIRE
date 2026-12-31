@@ -27,6 +27,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+    body: "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
+    body: "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+    body: "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully bloc",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    body: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Expl",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "Metro Author Hits Back as Russia Designates Developer 4A Games an 'Undesirable' Organization",
     body: "The developer of the Metro series of first-person shooters, 4A Games, has been flagged as an \u201cundesirable\u201d organization by Russian authorities. The Ukranian-founded, Malta-registered studio has been a",
     time: "just now",
