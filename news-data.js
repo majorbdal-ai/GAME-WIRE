@@ -37,6 +37,46 @@ const NEWS_ALL = [
     tag: "TRENDING",
     category: "GAMING",
     color: "var(--brand)",
+    title: "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+    body: "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    body: "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical p",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "tech",
+    tag: "TRENDING",
+    category: "HACKING",
+    color: "var(--violet)",
+    title: "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    body: "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo a",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
+    title: "My Friend Died Before GTA 6. Now I\u2019m Playing for Both of Us",
+    body: "The wait for GTA 6 was too long for some. Three months after my friend died, I'm playing Rockstar's much-anticipated game for the both of us.",
+    time: "just now",
+    link: "#"
+  },
+  {
+    section: "gaming",
+    tag: "TRENDING",
+    category: "GAMING",
+    color: "var(--brand)",
     title: "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
     body: "Will the Emperor ever actually wake up? We asked three leading Warhammer 40,000 lore experts.",
     time: "just now",
